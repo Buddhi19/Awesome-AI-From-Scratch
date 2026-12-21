@@ -285,6 +285,7 @@ print(f"CV Score: {scores.mean():.3f} (+/- {scores.std() * 2:.3f})")
 **Interactive Tools:**
 - 🎮 **[TensorFlow Playground](https://playground.tensorflow.org/)** - Experiment with neural networks
 - 🌐 **[Neural Network Simulator](https://nnplayground.com/)** - Visual learning
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 </details>
 
